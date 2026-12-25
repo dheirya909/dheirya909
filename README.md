@@ -52,11 +52,15 @@ Hold up one to four fingers to a camera and the computer tells a board which lig
 
 *The computer program is published; the board's code isn't in the repository.*
 
+<a href="https://github.com/dheirya909/Delhi-Air-Quality-Analysis"><img src="./assets/projects/project-05.svg" width="100%" alt="Delhi Air Quality Analysis illustration"></a>
+
 ### Delhi Air Quality Analysis
 
 Charts fine-particle pollution (PM2.5) readings from one monitoring station in New Delhi to show how it changes over the year.
 
 **Uses:** Python, Pandas, Matplotlib, Seaborn · [View repository](https://github.com/dheirya909/Delhi-Air-Quality-Analysis)
+
+<a href="https://github.com/dheirya909/excelarate"><img src="./assets/projects/project-06.svg" width="100%" alt="Excelarate illustration"></a>
 
 ### Excelarate
 

@@ -94,6 +94,20 @@ def art(s, i):
         for ox in (cx-75, cx+75):
             for r in range(10, 150, 12): s.circle(ox, cy, r, sw=1.2)
         s.circle(cx, cy, 34, RED, "none")
+    elif i == 4:  # monthly PM2.5 rose, January at the top
+        vals = C["projects"][4]["monthly_pm25"]; top = max(vals)
+        for r in (60, 105, 150): s.circle(cx, cy, r, c=STONE, extra='stroke-dasharray="3 6"')
+        for n, v in enumerate(vals):
+            if not v: continue
+            r = 30 + 130*v/top; a, b = math.radians(n*30-104), math.radians(n*30-76)
+            s.path(f"M{cx} {cy}L{cx+r*math.cos(a):.1f} {cy+r*math.sin(a):.1f}A{r:.1f} {r:.1f} 0 0 1 {cx+r*math.cos(b):.1f} {cy+r*math.sin(b):.1f}Z", RED if v == top else INK, PAPER, 2)
+        s.circle(cx, cy, 14, PAPER, "none")
+    elif i == 5:  # focus timer dial
+        for n in range(60):
+            a = math.radians(n*6-90); r = 128 if n % 5 == 0 else 142
+            s.line(cx+r*math.cos(a), cy+r*math.sin(a), cx+156*math.cos(a), cy+156*math.sin(a), INK, 4 if n % 5 == 0 else 1.5)
+        s.path(f"M{cx} {cy}V{cy-108}A108 108 0 0 1 {cx+108*math.sin(math.radians(150)):.1f} {cy-108*math.cos(math.radians(150)):.1f}Z", RED, "none")
+        s.circle(cx, cy, 108, c=INK, sw=2); s.circle(cx, cy, 12, INK, "none")
     else:  # truchet field
         random.seed(7)
         for gx in range(8):
@@ -203,7 +217,6 @@ def readme():
          f'<p align="center"><sub>{" · ".join(C["interests"])}</sub></p>', div, "## Projects"]
     for i, p in enumerate(C["projects"]):
         o += [link(p["url"], img(f"assets/projects/project-{i+1:02}.svg", f'{p["title"]} illustration')), about(p)]
-    o += [about(p) for p in C["more_projects"]]
     o += [div, "## Skills", "Technologies that appear in the projects above. This is not a proficiency rating, and team projects include shared work.",
           img("assets/graphics/skill-map.svg", "; ".join(f'{k}: {", ".join(v)}' for k, v in C["skills"].items())),
           "## GitHub activity", "**Contribution heatmap:** one square per day over the last year. Darker red means more contributions.",

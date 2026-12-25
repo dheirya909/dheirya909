@@ -81,23 +81,41 @@
       "what": "Hold up one to four fingers to a camera and the computer tells a board which light (LED) to switch on.",
       "tech": "Python, OpenCV, pre-trained hand-tracking models, ESP32",
       "note": "The computer program is published; the board's code isn't in the repository."
-    }
-  ],
-  "intro": "I'm a student who likes making stuff: scout rovers, sensor gadgets, data analysis and study tools. My interests are robotics, computer science, science and creative coding.",
-  "more_projects": [
+    },
     {
       "title": "Delhi Air Quality Analysis",
       "url": "https://github.com/dheirya909/Delhi-Air-Quality-Analysis",
       "what": "Charts fine-particle pollution (PM2.5) readings from one monitoring station in New Delhi to show how it changes over the year.",
       "tech": "Python, Pandas, Matplotlib, Seaborn",
-      "note": ""
+      "note": "",
+      "name": "Delhi Air",
+      "category": "DATA ANALYSIS",
+      "description": "Charts air pollution.",
+      "monthly_pm25": [
+        177.3,
+        104.6,
+        69.3,
+        62.2,
+        52.9,
+        42.8,
+        37.1,
+        33.9,
+        41.9,
+        82.2,
+        198.2,
+        171.6
+      ]
     },
     {
       "title": "Excelarate",
       "url": "https://github.com/dheirya909/excelarate",
       "what": "A study dashboard with a to-do list, focus timer, exam countdown, music and PDF storage.",
       "tech": "HTML, JavaScript, Firebase",
-      "note": "Running it needs your own Firebase setup."
+      "note": "Running it needs your own Firebase setup.",
+      "name": "Excelarate",
+      "category": "STUDY TOOL",
+      "description": "Helps you study."
     }
-  ]
+  ],
+  "intro": "I'm a student who likes making stuff: scout rovers, sensor gadgets, data analysis and study tools. My interests are robotics, computer science, science and creative coding."
 }
