@@ -1,0 +1,25 @@
+{
+  "name": "DHEIRYA",
+  "identity": "STUDENT / CREATIVE TECHNOLOGIST",
+  "github_username": "",
+  "email": "",
+  "social": {"GitHub": "", "LinkedIn": "", "Instagram": ""},
+  "status": "BUILDING",
+  "issue": "001",
+  "year": "2026",
+  "interests": ["Robotics", "Computer Science", "Science", "Creative Coding"],
+  "current_interest": "Add a current interest",
+  "skills": {
+    "PROGRAMMING": ["Python", "C++", "Java"],
+    "ROBOTICS": ["Arduino"],
+    "SYSTEMS": ["Linux"],
+    "CREATIVE COMPUTING": ["Add yours"],
+    "TOOLS": ["Git"]
+  },
+  "projects": [
+    {"name": "Project name", "category": "ROBOTICS", "description": "One short line.", "url": ""},
+    {"name": "Project name", "category": "COMPUTER SCIENCE", "description": "One short line.", "url": ""},
+    {"name": "Project name", "category": "SCIENCE", "description": "One short line.", "url": ""},
+    {"name": "Project name", "category": "CREATIVE CODING", "description": "One short line.", "url": ""}
+  ]
+}
