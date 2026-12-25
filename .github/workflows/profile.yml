@@ -11,7 +11,11 @@ jobs:
     runs-on: ubuntu-24.04
     steps:
       - uses: actions/checkout@v4
-      - run: sudo apt-get update && sudo apt-get install -y fonts-inter fonts-noto-cjk fonts-dejavu-core python3-fonttools fontconfig
+      - name: Install dependencies
+  run: |
+    sudo apt-get update
+    sudo apt-get install -y fonts-inter fonts-noto-cjk fonts-dejavu-core python3-fonttools fontconfig
+    /usr/bin/python3 -c "import fontTools; print('FontTools installed successfully')"
       - run: /usr/bin/python3 scripts/stats.py
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
