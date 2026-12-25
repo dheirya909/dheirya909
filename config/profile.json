@@ -1,25 +1,103 @@
 {
   "name": "DHEIRYA",
   "identity": "STUDENT / CREATIVE TECHNOLOGIST",
-  "github_username": "",
+  "github_username": "dheirya909",
   "email": "",
-  "social": {"GitHub": "", "LinkedIn": "", "Instagram": ""},
+  "social": {
+    "GitHub": "https://github.com/dheirya909",
+    "Portfolio": "https://dheiryakharbanda.vercel.app",
+    "Instagram": "https://instagram.com/dheirya_kh"
+  },
   "status": "BUILDING",
   "issue": "001",
   "year": "2026",
-  "interests": ["Robotics", "Computer Science", "Science", "Creative Coding"],
-  "current_interest": "Add a current interest",
+  "interests": [
+    "Robotics",
+    "Computer Science",
+    "Science",
+    "Creative Coding"
+  ],
+  "current_interest": "Delhi air-quality data",
   "skills": {
-    "PROGRAMMING": ["Python", "C++", "Java"],
-    "ROBOTICS": ["Arduino"],
-    "SYSTEMS": ["Linux"],
-    "CREATIVE COMPUTING": ["Add yours"],
-    "TOOLS": ["Git"]
+    "PROGRAMMING": [
+      "Python",
+      "C++",
+      "JavaScript"
+    ],
+    "ROBOTICS": [
+      "ESP32",
+      "Arduino"
+    ],
+    "SYSTEMS": [
+      "Wi-Fi",
+      "Firebase"
+    ],
+    "CREATIVE COMPUTING": [
+      "HTML",
+      "OpenCV"
+    ],
+    "TOOLS": [
+      "Git",
+      "Pandas"
+    ]
   },
   "projects": [
-    {"name": "Project name", "category": "ROBOTICS", "description": "One short line.", "url": ""},
-    {"name": "Project name", "category": "COMPUTER SCIENCE", "description": "One short line.", "url": ""},
-    {"name": "Project name", "category": "SCIENCE", "description": "One short line.", "url": ""},
-    {"name": "Project name", "category": "CREATIVE CODING", "description": "One short line.", "url": ""}
+    {
+      "name": "TRACE",
+      "category": "ROBOTICS",
+      "description": "Two scout rovers.",
+      "url": "https://github.com/dheirya909/Hackathon3.0",
+      "title": "TRACE",
+      "what": "A school hackathon team project: two small rovers designed to check damaged buildings before rescuers go in. They are built to sense obstacles, smoke or gas and heat, and send camera views and data to a computer that maps the area.",
+      "tech": "ESP32, C++, Python, HTML and JavaScript, Gemini chatbot",
+      "note": "The project website's news readings are simulated demo values."
+    },
+    {
+      "name": "SoilSense",
+      "category": "SENSORS + ML",
+      "description": "Soil field reports.",
+      "url": "https://github.com/dheirya909/soil-sense",
+      "title": "SoilSense",
+      "what": "A desktop dashboard that reads soil moisture, temperature and humidity, flags unusual readings and writes a plain-language report, even without internet.",
+      "tech": "Python, scikit-learn (machine learning), ESP32, Open-Meteo weather, Gemini",
+      "note": ""
+    },
+    {
+      "name": "ThermoBit",
+      "category": "SCIENCE",
+      "description": "Tests insulation.",
+      "url": "https://github.com/dheirya909/IoT-Weather-Thermal-Insulation",
+      "title": "ThermoBit",
+      "what": "Compares how well materials hold back heat. A small Wi-Fi board sends temperature and humidity readings to a computer, which graphs them and exports a PDF report.",
+      "tech": "ESP32-C3, DHT11 sensor, Arduino C++, Python, custom circuit board",
+      "note": ""
+    },
+    {
+      "name": "Gesture LEDs",
+      "category": "COMPUTER VISION",
+      "description": "Fingers light LEDs.",
+      "url": "https://github.com/dheirya909/Computer-Vision-LED-Control",
+      "title": "Hand-gesture LED control",
+      "what": "Hold up one to four fingers to a camera and the computer tells a board which light (LED) to switch on.",
+      "tech": "Python, OpenCV, pre-trained hand-tracking models, ESP32",
+      "note": "The computer program is published; the board's code isn't in the repository."
+    }
+  ],
+  "intro": "I'm a student who likes making stuff: scout rovers, sensor gadgets, data analysis and study tools. My interests are robotics, computer science, science and creative coding.",
+  "more_projects": [
+    {
+      "title": "Delhi Air Quality Analysis",
+      "url": "https://github.com/dheirya909/Delhi-Air-Quality-Analysis",
+      "what": "Charts fine-particle pollution (PM2.5) readings from one monitoring station in New Delhi to show how it changes over the year.",
+      "tech": "Python, Pandas, Matplotlib, Seaborn",
+      "note": ""
+    },
+    {
+      "title": "Excelarate",
+      "url": "https://github.com/dheirya909/excelarate",
+      "what": "A study dashboard with a to-do list, focus timer, exam countdown, music and PDF storage.",
+      "tech": "HTML, JavaScript, Firebase",
+      "note": "Running it needs your own Firebase setup."
+    }
   ]
 }

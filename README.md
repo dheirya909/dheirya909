@@ -2,6 +2,10 @@
 
 <img src="./assets/hero/hero-art.svg" width="100%" alt="DHEIRYA. Student / Creative Technologist.">
 
+## Hi, I'm Dheirya
+
+I'm a student who likes making stuff: scout rovers, sensor gadgets, data analysis and study tools. My interests are robotics, computer science, science and creative coding.
+
 <img src="./assets/hero/generative-art.svg" width="100%" alt="Generative line study">
 
 <img src="./assets/identity/monogram.svg" width="100%" alt="D monogram identity system">
@@ -10,25 +14,79 @@
 
 <img src="./assets/graphics/dividers.svg" width="100%" alt="">
 
-<img src="./assets/projects/project-01.svg" width="100%" alt="Project name: ROBOTICS. One short line.">
+## Projects
 
-<img src="./assets/projects/project-02.svg" width="100%" alt="Project name: COMPUTER SCIENCE. One short line.">
+<a href="https://github.com/dheirya909/Hackathon3.0"><img src="./assets/projects/project-01.svg" width="100%" alt="TRACE illustration"></a>
 
-<img src="./assets/projects/project-03.svg" width="100%" alt="Project name: SCIENCE. One short line.">
+### TRACE
 
-<img src="./assets/projects/project-04.svg" width="100%" alt="Project name: CREATIVE CODING. One short line.">
+A school hackathon team project: two small rovers designed to check damaged buildings before rescuers go in. They are built to sense obstacles, smoke or gas and heat, and send camera views and data to a computer that maps the area.
+
+**Uses:** ESP32, C++, Python, HTML and JavaScript, Gemini chatbot · [View repository](https://github.com/dheirya909/Hackathon3.0)
+
+*The project website's news readings are simulated demo values.*
+
+<a href="https://github.com/dheirya909/soil-sense"><img src="./assets/projects/project-02.svg" width="100%" alt="SoilSense illustration"></a>
+
+### SoilSense
+
+A desktop dashboard that reads soil moisture, temperature and humidity, flags unusual readings and writes a plain-language report, even without internet.
+
+**Uses:** Python, scikit-learn (machine learning), ESP32, Open-Meteo weather, Gemini · [View repository](https://github.com/dheirya909/soil-sense)
+
+<a href="https://github.com/dheirya909/IoT-Weather-Thermal-Insulation"><img src="./assets/projects/project-03.svg" width="100%" alt="ThermoBit illustration"></a>
+
+### ThermoBit
+
+Compares how well materials hold back heat. A small Wi-Fi board sends temperature and humidity readings to a computer, which graphs them and exports a PDF report.
+
+**Uses:** ESP32-C3, DHT11 sensor, Arduino C++, Python, custom circuit board · [View repository](https://github.com/dheirya909/IoT-Weather-Thermal-Insulation)
+
+<a href="https://github.com/dheirya909/Computer-Vision-LED-Control"><img src="./assets/projects/project-04.svg" width="100%" alt="Hand-gesture LED control illustration"></a>
+
+### Hand-gesture LED control
+
+Hold up one to four fingers to a camera and the computer tells a board which light (LED) to switch on.
+
+**Uses:** Python, OpenCV, pre-trained hand-tracking models, ESP32 · [View repository](https://github.com/dheirya909/Computer-Vision-LED-Control)
+
+*The computer program is published; the board's code isn't in the repository.*
+
+### Delhi Air Quality Analysis
+
+Charts fine-particle pollution (PM2.5) readings from one monitoring station in New Delhi to show how it changes over the year.
+
+**Uses:** Python, Pandas, Matplotlib, Seaborn · [View repository](https://github.com/dheirya909/Delhi-Air-Quality-Analysis)
+
+### Excelarate
+
+A study dashboard with a to-do list, focus timer, exam countdown, music and PDF storage.
+
+**Uses:** HTML, JavaScript, Firebase · [View repository](https://github.com/dheirya909/excelarate)
+
+*Running it needs your own Firebase setup.*
 
 <img src="./assets/graphics/dividers.svg" width="100%" alt="">
 
-<img src="./assets/graphics/skill-map.svg" width="100%" alt="PROGRAMMING: Python, C++, Java; ROBOTICS: Arduino; SYSTEMS: Linux; CREATIVE COMPUTING: Add yours; TOOLS: Git">
+## Skills
+
+Technologies that appear in the projects above. This is not a proficiency rating, and team projects include shared work.
+
+<img src="./assets/graphics/skill-map.svg" width="100%" alt="PROGRAMMING: Python, C++, JavaScript; ROBOTICS: ESP32, Arduino; SYSTEMS: Wi-Fi, Firebase; CREATIVE COMPUTING: HTML, OpenCV; TOOLS: Git, Pandas">
+
+## GitHub activity
+
+**Contribution heatmap:** one square per day over the last year. Darker red means more contributions.
 
 <img src="./assets/data/activity.svg" width="100%" alt="Contribution activity and heatmap">
+
+**Numbers:** public repositories, stars, day streaks and most-used languages.
 
 <img src="./assets/data/stats.svg" width="100%" alt="GitHub statistics, streaks and languages">
 
 <img src="./assets/animation/generative-animation.gif" width="100%" alt="Slowly turning orbital lines">
 
-<img src="./assets/graphics/mascot.svg" width="100%" alt="Pixel robot. Currently: Add a current interest">
+<img src="./assets/graphics/mascot.svg" width="100%" alt="Pixel robot. Latest: Delhi air-quality data">
 
 <img src="./assets/graphics/dividers.svg" width="100%" alt="">
 
@@ -41,4 +99,4 @@
    +------------------------------+
 ```
 
-<p align="center"><sub>GitHub (add link) &nbsp;/&nbsp; LinkedIn (add link) &nbsp;/&nbsp; Instagram (add link) &nbsp;/&nbsp; Email (add address)</sub></p>
+**Find me:** [GitHub](https://github.com/dheirya909) · [Portfolio](https://dheiryakharbanda.vercel.app) · [Instagram](https://instagram.com/dheirya_kh)
